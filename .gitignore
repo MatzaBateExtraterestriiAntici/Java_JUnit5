@@ -1,0 +1,10 @@
+*.class
+
+# Package Files #
+*.war
+*.ear
+.project
+.settings
+
+# Bin folder #
+bin
