@@ -1,6 +1,7 @@
 package tests.employeesPage;
 
 import org.junit.jupiter.api.Assertions;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -32,18 +33,24 @@ public class EmployeesPage_methods {
 	
 	public void VerifyTheEmployeePageControlsAreDisplayed() throws InterruptedException, NamingException {
 
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.EmployeeTable().get("Id"));
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.RandomNameGeneratorInputBox().get("Id"));
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.RandomNameGenerateButton().get("Id"));
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.DeleteEmployeeByIdInputBox().get("Id"));
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.DeleteEmployeeByIdButton().get("Id"));
-		// Wait until the table element is properly displayed
-		new Pause(_ui).untilElementPresent(EmployeesPage_repository.DeleteEmployeeTableButton().get("Id"));
+		// Create a list with all the element IDs
+		List<String> elementIds = Arrays.asList(EmployeesPage_repository.EmployeeTable().get("Id")
+												,EmployeesPage_repository.RandomNameGeneratorInputBox().get("Id")
+												,EmployeesPage_repository.RandomNameGenerateButton().get("Id")
+												,EmployeesPage_repository.DeleteEmployeeByIdInputBox().get("Id")
+												,EmployeesPage_repository.DeleteEmployeeByIdButton().get("Id")
+												,EmployeesPage_repository.DeleteEmployeeTableButton().get("Id"));
+		
+		// Perform a certain action for each element of the list
+		elementIds.forEach(id -> {
+			try {
+				// Wait until the  element is properly displayed
+				new Pause(_ui).untilElementPresent(id);
+			} 
+			catch (Exception e) {
+				Assertions.fail(e.getStackTrace().toString());
+			}
+		});
 		
 	}
 	
