@@ -32,6 +32,10 @@ public class ElementActions{
 			((JavascriptExecutor) _ui).executeScript("arguments[0].style.outline = 'none';", ele);
 		}
 	}
+	
+	public void removeFocusFromACertainElement(WebElement ele) {
+		((JavascriptExecutor) _ui).executeScript("arguments[0].blur();", ele);
+	}
 
 	public void customClick(String id) {
 		WebElement ele = _ui.findElement(By.id(id));
@@ -45,5 +49,5 @@ public class ElementActions{
 		ele.click(); // Then simply click
 		highlight(ele, false);
 	}
-
+	
 }
