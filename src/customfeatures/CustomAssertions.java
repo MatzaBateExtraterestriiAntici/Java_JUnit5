@@ -6,7 +6,7 @@ import org.openqa.selenium.WebElement;
 
 public class CustomAssertions {
 
-	public static boolean customAssertObjectsAreEqual(String first, String second) {
+	public static boolean customAssertObjectsAreEqual(Object first, Object second) {
 		try {
 			// Verify that the two Object elements provided are equal
 			Assertions.assertEquals(first, second);

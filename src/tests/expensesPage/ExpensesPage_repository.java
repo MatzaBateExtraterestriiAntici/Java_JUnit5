@@ -1,6 +1,8 @@
 package tests.expensesPage;
 
+import java.util.Arrays;
 import java.util.HashMap;
+import java.util.List;
 
 public class ExpensesPage_repository {
 
@@ -62,6 +64,12 @@ public class ExpensesPage_repository {
 		return map;
 	}
 	
+	public static HashMap<String, String> TablePagesLinkNumbers() {
+		HashMap<String, String> map = new HashMap<String, String>();
+		map.put("Id", "nav");
+		return map;
+	}
+	
 	public static HashMap<String, String> DeleteExpenseByIdButton() {
 		HashMap<String, String> map = new HashMap<String, String>();
 		map.put("Id", "deleteCommentsByIdButton");
@@ -72,6 +80,10 @@ public class ExpensesPage_repository {
 		HashMap<String, String> map = new HashMap<String, String>();
 		map.put("Id", "deleteEntireTableButton");
 		return map;
+	}
+	
+	public static List<String> ListOfPossibleExpenses() {
+		return Arrays.asList("Rock", "Paper", "Scissors", "Lizzard", "Spock", "Bubu");
 	}
 	
 }

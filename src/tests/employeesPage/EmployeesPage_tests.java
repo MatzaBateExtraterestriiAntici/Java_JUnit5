@@ -80,7 +80,7 @@ public class EmployeesPage_tests {
 	@Order(2)
 	@DisplayName("Delete the entire Employee Database")
 	@Test()
-	public void DeleteAllEntriesFromTheDatabase() throws InterruptedException, NamingException {
+	public void DeleteAllEntriesFromTheEmployeesDatabase() throws InterruptedException, NamingException {
 		
 		// Navigate to the "Calculations" page 
     	new environment.navigation.Navigation_methods(_ui).GoToTheHomePageThenToACertainPage("Employees");
