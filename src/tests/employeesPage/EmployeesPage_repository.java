@@ -28,7 +28,7 @@ public class EmployeesPage_repository {
 	public static HashMap<String, String> AddEmployeeForm() {
 		HashMap<String, String> map = new HashMap<String, String>();
 		map.put("Id", "addCommentsForm");
-		map.put("Action", "addEmployees.php");
+		map.put("Action", "php/phpEmployees/addEmployees.php");
 		return map;
 	}
 	

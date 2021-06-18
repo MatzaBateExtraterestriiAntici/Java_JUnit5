@@ -18,7 +18,7 @@ public class ExpensesPage_repository {
 	public static HashMap<String, String> AddExpenseForm() {
 		HashMap<String, String> map = new HashMap<String, String>();
 		map.put("Id", "addCommentsForm");
-		map.put("Action", "addExpenses.php");
+		map.put("Action", "php/phpExpenses/addExpenses.php");
 		return map;
 	}
 	

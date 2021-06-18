@@ -28,7 +28,6 @@ public class Navigation_repository {
 	
 	public static HashMap<String, String> IdOfNavigationButtons() {
 		HashMap<String, String> map = new HashMap<String, String>();
-		map.put("./", "empty");
 		map.put("Home", "home");
 		map.put("Lists", "lists");
 		map.put("Modals", "modals");
@@ -39,7 +38,6 @@ public class Navigation_repository {
 		map.put("Contact", "contact");
 		map.put("Maps", "maps");
 		map.put("About", "about");
-		map.put("Travel", "travel");
 		return map;
 	}
 }

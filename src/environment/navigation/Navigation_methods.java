@@ -32,7 +32,7 @@ public class Navigation_methods {
 	 */
 	public void GoToTheHomePage() throws InterruptedException, NamingException {
 		// Go to the HOME page of the application
-		_ui.get("http://daguno.rf.gd/home.html");
+		_ui.get("http://daguno.rf.gd/index.html");
 
 		// Wait until the hope page is displayed and the "GoToGoogle" button is present
 		new Pause(_ui).untilElementPresent(HomePage_repository.ButtonGoToGoogle().get("Id"));
